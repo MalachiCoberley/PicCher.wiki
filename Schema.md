@@ -33,5 +33,7 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key, indexed |
 | `follower_id` | integer | not null, foreign key, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 * index on `user_id`
 * index on `follower_id`
