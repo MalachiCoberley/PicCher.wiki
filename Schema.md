@@ -13,3 +13,17 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+***
+
+## `posts`
+|  Column Name | Data Type  |  Details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `image_url` | string | not null |
+| `title` | string | not null |
+| `description` | string | not null |
+| `author_id` | string | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `author_id` references `users`
+* index on `author_id`
