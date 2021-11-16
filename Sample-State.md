@@ -50,7 +50,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    postForm: ["Title cannot be blank"],
+    postForm: ["Title cannot be blank"]
   },
   session: { currentUserId: 22 }
 }
