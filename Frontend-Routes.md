@@ -4,3 +4,5 @@
     * `SessionForm`
 * `/signup`
     * `SessionForm`
+* `/users/:userid`
+    * `ProfileComponent`
