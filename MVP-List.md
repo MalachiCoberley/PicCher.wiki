@@ -11,7 +11,8 @@ PicCher is a 500px clone that allows users to share pictures they have taken, fo
 
 ### 3. Post Pictures (11/24 2 days)
 * Logged in users can post pictures
-* Users can delete their own posts
+* Users can edit their posts
+* Users can delete their posts
 
 ### 4. Follows (11/26 1 day
 * Logged in users can follow other users
@@ -23,5 +24,6 @@ PicCher is a 500px clone that allows users to share pictures they have taken, fo
 
 ### 6. Profile Page (12/1 1 day)
 * Shows a public profile of a user's photos
+* Allows users to update profile info
 
 ### 7. Production README (12/2)
