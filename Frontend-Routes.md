@@ -1,16 +1,22 @@
 * `/`
-    * `Nav Bar`  - link to landing page, profile, login/logout, upload
+    * `NavBar`  - link to landing page, profile, login/logout, upload
     * `Splash` - For logged-out users. site info / sign-in/up links
     * `PhotoComponent` - for logged-in users
 * `/login`
-    * `Nav Bar`
+    * `NavBar`
     * `SessionForm`
 * `/signup`
-    * `Nav Bar`
+    * `NavBar`
     * `SessionForm`
 * `/users/:userid`
-    * `Nav Bar`
+    * `NavBar`
     * `ProfileComponent`
     * `PhotosComponent`
 * `/posts/new`
+    * `NavBar`
+    * `PostForm`
 * `/posts/:postId`
+    * `PostShow`
+* `/posts/:postId/edit`
+    * `NavBar`
+    * `PostForm`
