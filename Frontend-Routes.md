@@ -12,5 +12,5 @@
     * `Nav Bar`
     * `ProfileComponent`
     * `PhotosComponent`
-* `/photos/new`
-* `/photos/new`
+* `/posts/new`
+* `/posts/:postId`
