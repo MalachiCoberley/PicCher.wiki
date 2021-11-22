@@ -1,6 +1,6 @@
 Welcome to the PicCher wiki!
 
-[Click here to isit PicCher](#)
+[Click here to visit PicCher](#)
 
 # PicCher Design Documents
 [MVP List](https://github.com/MalachiCoberley/PicCher/wiki/MVP-List) <br>
