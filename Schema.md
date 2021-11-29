@@ -25,7 +25,7 @@
 | `description` | string |  |
 | `location` | string |  |
 | `date_taken` | string |  |
-| `author_id` | string | not null, indexed, foreign key |
+| `author_id` | integer| not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `author_id` references `users`
