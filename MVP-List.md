@@ -19,8 +19,8 @@ PicCher is a 500px clone that allows users to share pictures they have taken, fo
 * Following/Follower counts are displayed for each user
 
 ### 5. Home Feed (11/29 2 days)
-* Logged in users will be shown images from those they follow
-* Logged out users or those that are not following anyone will receive a feed of all public photos
+* Logged in users will be shown images from other PicCher users
+* Bonus Feature - Home feed will only show pictures from people you follow and dynamically populated with additional images if there is nothing recent.
 
 ### 6. Profile Page (12/1 1 day)
 * Shows a public profile of a user's photos
